@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postingan 5 Slide Cinta dengan Musik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="post-container">
+        <div class="post-header">
+            <img src="profile.jpeg" alt="Profil Egaforever" class="profile-pic">
+            <span class="username">egaforever</span>
+        </div>
+
+        <div class="carousel-wrapper">
+            <div class="carousel-inner" id="carousel-inner">
+                <img src="post1.jpeg" class="carousel-item active" alt="Foto Postingan 1">
+                <img src="post2.jpeg" class="carousel-item" alt="Foto Postingan 2">
+                <img src="post3.jpeg" class="carousel-item" alt="Foto Postingan 3">
+                <img src="post4.jpeg" class="carousel-item" alt="Foto Postingan 4">
+                <img src="post5.jpeg" class="carousel-item" alt="Foto Postingan 5">
+            </div>
+            <button class="prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="next-btn" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+
+        <audio id="post-music" loop>
+            <source src="LAGU.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung elemen audio.
+        </audio>
+
+        <div class="music-info" id="music-info-container">
+            <span class="music-icon">🎶</span>
+            <span class="music-title">Lagu: The Night We Met-Lord Huron</span>
+            <button id="music-toggle-btn" class="music-toggle-btn">Putar</button>
+        </div>
+
+        <div class="post-info">
+            <div class="post-actions">
+                <button id="like-button" class="action-btn like-btn">❤️ Suka</button>
+                <button id="comment-button" class="action-btn comment-btn">💬 Komentar</button>
+            </div>
+            <div class="slide-indicators" id="slide-indicators">
+                </div>
+        </div>
+
+        <div id="love-percentage" class="love-percentage">
+            Persentase Cinta: <span id="love-value">0%</span>
+        </div>
+
+        <div id="comment-section" class="comment-section" style="display:none;">
+            <p><strong>myloveforyou:</strong> LUCUNYAAAAA KITAAAA <3 </p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

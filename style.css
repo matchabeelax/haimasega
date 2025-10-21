@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.post-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: #fff;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.profile-pic {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.username {
+    font-weight: bold;
+}
+
+/* --- Gaya Informasi Musik --- */
+.music-info {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    background-color: #f0f0f0;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.music-icon {
+    margin-right: 5px;
+}
+
+.music-title {
+    flex-grow: 1;
+    font-weight: 500;
+}
+
+.music-toggle-btn {
+    background-color: transparent;
+    border: 1px solid #dbdbdb;
+    border-radius: 4px;
+    padding: 2px 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+/* --- Gaya Carousel (Slide Gambar) --- */
+.carousel-wrapper {
+    position: relative;
+    width: 100%;
+    overflow: hidden; 
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.3s ease-in-out;
+}
+
+.carousel-item {
+    width: 100%;
+    flex-shrink: 0; 
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1 / 1; 
+}
+
+.prev-btn, .next-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    font-size: 1.2em;
+}
+
+.prev-btn { left: 10px; }
+.next-btn { right: 10px; }
+/* ------------------- */
+
+.post-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+.like-btn { color: #ed4956; }
+.comment-btn { color: #262626; }
+
+/* Indikator Slide */
+.slide-indicators {
+    display: flex;
+}
+
+.dot {
+    height: 6px;
+    width: 6px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dot.active {
+    background-color: #0095f6;
+}
+
+.love-percentage {
+    padding: 10px;
+    font-weight: bold;
+    color: #4CAF50; /* Warna hijau untuk persentase cinta */
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+#love-value {
+    font-size: 1.2em;
+}
+
+.comment-section {
+    padding: 10px;
+    border-top: 1px solid #efefef;
+}
